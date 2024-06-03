@@ -43,7 +43,7 @@ Ref: https://docs.solanalabs.com/operations/requirements
 ## Software
 
 - We build and run on Ubuntu 20.04.
-- See [Installing Solana CLI](../cli/install.md) for the current Solana software release.
+- See [Installing Solana CLI](https://docs.solanalabs.com/cli/install) for the current Solana software release.
 
 Prebuilt binaries are available for Linux x86_64 on CPUs supporting AVX2 \(Ubuntu 20.04 recommended\).
 MacOS or WSL users may build from source.
