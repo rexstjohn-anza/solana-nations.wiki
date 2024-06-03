@@ -1,3 +1,5 @@
+#Node Requirements
+
 ## Hardware Recommendations
 
 The hardware recommendations below are provided as a guide.  Operators are encouraged to do their own performance testing.
@@ -73,8 +75,8 @@ the internet on staked, mainnet-beta validators.
 - 8899 TCP - JSONRPC over HTTP. Change with `--rpc-port RPC_PORT``
 - 8900 TCP - JSONRPC over Websockets. Derived. Uses `RPC_PORT + 1`
 
-Here is where to order it
+#Here is where to order it
 
-Here are the datacenters
+#Here are the datacenters
 
-Here is how much it costs
+#Here is how much it costs
