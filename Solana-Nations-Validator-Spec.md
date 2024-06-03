@@ -5,8 +5,8 @@ The hardware recommendations below are provided as a guide.  Operators are encou
 **NOTE**: These recommendations may be out of date as the network grows and resource requirements change.
 
 - CPU
-  - 12 cores / 24 threads, or more
-  - 2.8GHz base clock speed, or faster
+  - 12 cores / 24 threads, or more (16/32 recommended)
+  - 2.8GHz base clock speed, or faster (3.0Ghz+ recommended)
   - SHA extensions instruction support
     - AMD Gen 3 or newer
       - Known to work:
@@ -36,6 +36,8 @@ The hardware recommendations below are provided as a guide.  Operators are encou
 - GPUs
   - Not necessary at this time
   - Operators in the validator community do not use GPUs currently
+
+
 Here is where to order it
 
 Here are the datacenters
