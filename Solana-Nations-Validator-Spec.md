@@ -49,7 +49,7 @@ Prebuilt binaries are available for Linux x86_64 on CPUs supporting AVX2 \(Ubunt
 MacOS or WSL users may build from source.
 
 ## Networking
-Internet service should be at least 1GBbit/s symmetric, commercial. 10GBit/s preferred (especially for mainnet-beta). A typical node pushes 50tb+ egress to keep up with the chain, which increases with the size of your stake.
+Internet service should be at least 1GBbit/s symmetric, commercial. 10GBit/s preferred (especially for mainnet-beta). A typical node pushes 100tb+ (50tb+ egress) a month to keep up with the chain, which increases with the size of your stake.
 
 ### Port Forwarding
 The following ports need to be open to the internet for both inbound and outbound
