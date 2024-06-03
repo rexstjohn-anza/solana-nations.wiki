@@ -16,7 +16,7 @@ Ref: https://docs.solanalabs.com/operations/requirements
     otherwise)
   - Support for AVX512f is helpful
 
-  - AMD Gen 3 or newer
+- AMD Gen 3 or newer
     - Known to work
         - **Bare minimum**: Epyc Gen 2: 7402
         - **Current baseline**: Epyc Gen 3: 7443p, 7313, 74F3
