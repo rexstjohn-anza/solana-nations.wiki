@@ -12,7 +12,7 @@ Ref: https://docs.solanalabs.com/operations/requirements
   - 12 cores / 24 threads, or more (16/32 recommended)
   - 2.8GHz base clock speed, or faster (3.0Ghz+ recommended)
   - SHA extensions instruction support
- - AVX2 instruction support (to use official release binaries, self-compile
+  - AVX2 instruction support (to use official release binaries, self-compile
     otherwise)
   - Support for AVX512f is helpful
 
