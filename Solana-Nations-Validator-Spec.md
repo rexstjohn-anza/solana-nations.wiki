@@ -35,8 +35,9 @@ Ref: https://docs.solanalabs.com/operations/requirements
     - Snapshots: 250GB or larger. High TBW suggested
     - OS: (Optional) 500GB, or larger. SATA OK
 
-The OS may be installed on the ledger disk, though testing has shown better performance with the ledger on its own disk.
-Accounts and ledger _can_ be stored on the same disk, however due to high IOPS, this is not recommended.
+    - The OS may be installed on the ledger disk, though testing has shown better performance with the ledger on its own disk.
+    - Accounts and ledger _can_ be stored on the same disk, however due to high IOPS, this is not recommended.
+
 The Samsung 970 and 980 Pro series SSDs are popular with the validator community.
 
 - GPUs
