@@ -4,6 +4,8 @@ The hardware recommendations below are provided as a guide.  Operators are encou
 
 **NOTE**: These recommendations may be out of date as the network grows and resource requirements change.
 
+Ref: https://docs.solanalabs.com/operations/requirements
+
 - CPU
   - 12 cores / 24 threads, or more (16/32 recommended)
   - 2.8GHz base clock speed, or faster (3.0Ghz+ recommended)
