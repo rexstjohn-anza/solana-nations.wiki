@@ -10,11 +10,11 @@ Ref: https://docs.solanalabs.com/operations/requirements
   - 12 cores / 24 threads, or more (16/32 recommended)
   - 2.8GHz base clock speed, or faster (3.0Ghz+ recommended)
   - SHA extensions instruction support
-    - AMD Gen 3 or newer
-      - Known to work:
-        - **Bare minimum**: Epyc Gen 2: 7402
-        - **Current baseline**: Epyc Gen 3: 7443p, 7313, 74F3
-        - **Recommended for Futureproofing**: Epyc Gen 4: 9554, 9354, 9274, 9174. TR: 7965wx
+  - AMD Gen 3 or newer
+    - Known to work
+    - **Bare minimum**: Epyc Gen 2: 7402
+      - **Current baseline**: Epyc Gen 3: 7443p, 7313, 74F3
+      - **Recommended for Futureproofing**: Epyc Gen 4: 9554, 9354, 9274, 9174. TR: 7965wx
     - Intel Ice Lake or newer
       - Should work: Xeon Gold 6[45]xx, and Xeon Platinum
   - AVX2 instruction support (to use official release binaries, self-compile
